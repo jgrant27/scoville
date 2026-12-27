@@ -1,3 +1,5 @@
+[![GitProof: Cryptographically Sealed](https://gitproof.legendrail.com/badge.svg)](https://gitproof.legendrail.com)
+
 # Scoville Trading Bot 🌶️
 
 Scoville is a terminal-based application for running and monitoring a phased, simulated trading strategy. It is designed to model a market-making or price-support scenario through a sequence of automated steps, providing real-time feedback through an interactive TUI dashboard.
